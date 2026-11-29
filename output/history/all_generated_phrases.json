@@ -26991,7 +26991,28 @@
       "transliteration": "Posielam ti teplé myšlienky na sviatky.",
       "category": "Holidays",
       "generated_at": "2026-11-29T11:31:20.103692"
+    },
+    {
+      "english": "I need clean socks for today.",
+      "slovak": "Potrebujem čisté ponožky na dnes.",
+      "transliteration": "Potrebuji ciste ponozky na dnes.",
+      "category": "Clothes",
+      "generated_at": "2026-11-29T18:26:59.049494"
+    },
+    {
+      "english": "These slippers are so soft.",
+      "slovak": "Tieto papuče sú tak mäkké.",
+      "transliteration": "Tieto papuce su tak makke.",
+      "category": "Clothes",
+      "generated_at": "2026-11-29T18:26:59.049511"
+    },
+    {
+      "english": "My sweater lost its shape a bit.",
+      "slovak": "Môj sveter trochu stratil tvar.",
+      "transliteration": "Moj sveter trochu stratil tvar.",
+      "category": "Clothes",
+      "generated_at": "2026-11-29T18:26:59.049512"
     }
   ],
-  "last_updated": "2026-11-29T11:31:20.103696"
+  "last_updated": "2026-11-29T18:26:59.049514"
 }
