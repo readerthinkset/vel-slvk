@@ -27012,7 +27012,28 @@
       "transliteration": "Moj sveter trochu stratil tvar.",
       "category": "Clothes",
       "generated_at": "2026-11-29T18:26:59.049512"
+    },
+    {
+      "english": "Keep calm, let it unfold.",
+      "slovak": "Zostaň pokojný, nechaj to dozrieť.",
+      "transliteration": "Zostaň pokojný, nechaj to dozrieť",
+      "category": "Patience",
+      "generated_at": "2026-11-30T03:01:19.212306"
+    },
+    {
+      "english": "Don’t force it, wait your turn.",
+      "slovak": "Núť to nemusíš, počkaj si na rad.",
+      "transliteration": "Nuť to nemušíš, počkaj si na rad",
+      "category": "Patience",
+      "generated_at": "2026-11-30T03:01:19.212320"
+    },
+    {
+      "english": "Slow down, you’ll get there.",
+      "slovak": "Spomaľ, dôjdeš tam.",
+      "transliteration": "Spomaľ, dôjdeš tam",
+      "category": "Patience",
+      "generated_at": "2026-11-30T03:01:19.212322"
     }
   ],
-  "last_updated": "2026-11-29T18:26:59.049514"
+  "last_updated": "2026-11-30T03:01:19.212324"
 }
