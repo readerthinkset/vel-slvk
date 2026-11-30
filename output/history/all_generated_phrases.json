@@ -27054,7 +27054,28 @@
       "transliteration": "Vždy ma rozveselíš, nech sa deje čokoľvek.",
       "category": "Friendship",
       "generated_at": "2026-11-30T12:58:23.031827"
+    },
+    {
+      "english": "Point your mouth, make the sound.",
+      "slovak": "Namier si ústa, sprav ten zvuk.",
+      "transliteration": "NAMier si USTa, sprav ten zvuk",
+      "category": "Directions",
+      "generated_at": "2026-11-30T23:03:17.465648"
+    },
+    {
+      "english": "Watch my mouth, then try.",
+      "slovak": "Pozri na moje ústa, a skúšaj.",
+      "transliteration": "POzri na MOje Usta, a SKUŠaj",
+      "category": "Directions",
+      "generated_at": "2026-11-30T23:03:17.465667"
+    },
+    {
+      "english": "Say it softly, don't rush.",
+      "slovak": "Povedz to potichu, neponáhľaj sa.",
+      "transliteration": "POvedz to POTichu, nepoÑAHLaj sa",
+      "category": "Directions",
+      "generated_at": "2026-11-30T23:03:17.465669"
     }
   ],
-  "last_updated": "2026-11-30T12:58:23.031829"
+  "last_updated": "2026-11-30T23:03:17.465672"
 }
