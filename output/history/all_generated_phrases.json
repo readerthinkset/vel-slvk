@@ -27138,7 +27138,28 @@
       "transliteration": "ZVLAD-nes to, PO JEd-nom NA-dychu.",
       "category": "Courage",
       "generated_at": "2026-12-02T07:30:35.066106"
+    },
+    {
+      "english": "It might rain later today, so carry an umbrella.",
+      "slovak": "Môže pršať neskôr, zober si dáždnik.",
+      "transliteration": "Moh-la pršať neskor, zober si daždnik",
+      "category": "Weather",
+      "generated_at": "2026-12-02T17:26:39.491558"
+    },
+    {
+      "english": "The weather is chilly this morning.",
+      "slovak": "Ráno je dnes chladno.",
+      "transliteration": "Ráno je dnes chladno",
+      "category": "Weather",
+      "generated_at": "2026-12-02T17:26:39.491575"
+    },
+    {
+      "english": "I hear thunder, but it’s not close.",
+      "slovak": "Počujem hromy, ale nie sú blízko.",
+      "transliteration": "Počujem hromy, ale nie sú blízko",
+      "category": "Weather",
+      "generated_at": "2026-12-02T17:26:39.491577"
     }
   ],
-  "last_updated": "2026-12-02T07:30:35.066108"
+  "last_updated": "2026-12-02T17:26:39.491579"
 }
