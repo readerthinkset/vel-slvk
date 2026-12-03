@@ -27159,7 +27159,28 @@
       "transliteration": "Počujem hromy, ale nie sú blízko",
       "category": "Weather",
       "generated_at": "2026-12-02T17:26:39.491577"
+    },
+    {
+      "english": "When it’s hard, slow down and continue.",
+      "slovak": "Keď je ťažko, spomaľ a pokračuj.",
+      "transliteration": "Kej je ťažko, spomaľ a pokračuj.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-03T01:39:24.106169"
+    },
+    {
+      "english": "Practice now, improvement comes later.",
+      "slovak": "Cvič teraz, zlepšenie príde neskôr.",
+      "transliteration": "Čvič teraz, zlepšenie prídie neskôr.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-03T01:39:24.106184"
+    },
+    {
+      "english": "Say it again, your tongue learns.",
+      "slovak": "Povedz to znova, jazyk sa učí.",
+      "transliteration": "Poviedz to znova, jazyk sa učí.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-03T01:39:24.106186"
     }
   ],
-  "last_updated": "2026-12-02T17:26:39.491579"
+  "last_updated": "2026-12-03T01:39:24.106188"
 }
