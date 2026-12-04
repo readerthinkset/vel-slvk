@@ -27222,7 +27222,28 @@
       "transliteration": "Ma-ly trénink ti po-máha za-pa-me-tať si rí-chlej-šie",
       "category": "Growth",
       "generated_at": "2026-12-03T21:15:30.665669"
+    },
+    {
+      "english": "A robin hops around the garden.",
+      "slovak": "Červienka poskakuje po záhrade.",
+      "transliteration": "červienka poskakuje po záhrade",
+      "category": "Animals",
+      "generated_at": "2026-12-04T03:55:52.385015"
+    },
+    {
+      "english": "A wolf howls in the distant hills.",
+      "slovak": "Vlci zavýjajú v diaľky kopcoch.",
+      "transliteration": "Vlci zavýjajú v diaľky kopcoch",
+      "category": "Animals",
+      "generated_at": "2026-12-04T03:55:52.385027"
+    },
+    {
+      "english": "A turtle slowly crosses the road.",
+      "slovak": "Korytnačka pomaly prechádza cez cestu.",
+      "transliteration": "Korytnačka pomaly prechádza cez cestu",
+      "category": "Animals",
+      "generated_at": "2026-12-04T03:55:52.385029"
     }
   ],
-  "last_updated": "2026-12-03T21:15:30.665671"
+  "last_updated": "2026-12-04T03:55:52.385031"
 }
