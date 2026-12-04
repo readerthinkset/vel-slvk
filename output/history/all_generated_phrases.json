@@ -27243,7 +27243,28 @@
       "transliteration": "Korytnačka pomaly prechádza cez cestu",
       "category": "Animals",
       "generated_at": "2026-12-04T03:55:52.385029"
+    },
+    {
+      "english": "Good things are on their way.",
+      "slovak": "Dobré veci sú na ceste.",
+      "transliteration": "Dobré veci sú na ceste.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-04T10:52:46.956804"
+    },
+    {
+      "english": "Take a breath, and keep going.",
+      "slovak": "Nadýchni sa, a pokračuj ďalej.",
+      "transliteration": "Nadychni sa, a pokračuj ďalej.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-04T10:52:46.956821"
+    },
+    {
+      "english": "You’re allowed to rest today.",
+      "slovak": "Dnes máš právo oddychovať.",
+      "transliteration": "Dnes máš právo oddychovať.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-04T10:52:46.956823"
     }
   ],
-  "last_updated": "2026-12-04T03:55:52.385031"
+  "last_updated": "2026-12-04T10:52:46.956824"
 }
