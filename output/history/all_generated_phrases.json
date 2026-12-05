@@ -27327,7 +27327,28 @@
       "transliteration": "Oceľovo modrá, chladná, čistá a stále.",
       "category": "Colors",
       "generated_at": "2026-12-05T11:31:30.685987"
+    },
+    {
+      "english": "Can you help me install this update?",
+      "slovak": "Môžeš mi pomôcť nainštalovať túto aktualizáciu?",
+      "transliteration": "Možeš mi pomôcť nainštalovať túto aktualizáciu",
+      "category": "Technology",
+      "generated_at": "2026-12-05T18:33:36.590317"
+    },
+    {
+      "english": "My phone keeps overheating, is that normal?",
+      "slovak": "Môj telefón sa stále prehrieva, je to normálne?",
+      "transliteration": "Môj telefón sa stále prehrieva, je to normálne",
+      "category": "Technology",
+      "generated_at": "2026-12-05T18:33:36.590328"
+    },
+    {
+      "english": "Turn off location, I prefer more privacy.",
+      "slovak": "Vypni polohu, radšej mám viac súkromia.",
+      "transliteration": "Vypni polohu, radšej mám viac súkromia",
+      "category": "Technology",
+      "generated_at": "2026-12-05T18:33:36.590330"
     }
   ],
-  "last_updated": "2026-12-05T11:31:30.685989"
+  "last_updated": "2026-12-05T18:33:36.590332"
 }
