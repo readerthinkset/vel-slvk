@@ -27390,7 +27390,28 @@
       "transliteration": "Co je dnes tu najlepse",
       "category": "Restaurant",
       "generated_at": "2026-12-06T11:25:37.847372"
+    },
+    {
+      "english": "My head is pounding right now.",
+      "slovak": "Moju hlavu práve búši bolesť.",
+      "transliteration": "Moja hlavu prave buši bolesť",
+      "category": "Body Parts",
+      "generated_at": "2026-12-06T18:26:46.616299"
+    },
+    {
+      "english": "Your knee is scraped again today.",
+      "slovak": "Tvoje koleno je dnes zase odreté.",
+      "transliteration": "Tvoje koleno je dnes zase odrete",
+      "category": "Body Parts",
+      "generated_at": "2026-12-06T18:26:46.616313"
+    },
+    {
+      "english": "His eyelid twitches when he’s tired.",
+      "slovak": "Jeho viečko sa mu škubne, keď je unavený.",
+      "transliteration": "Jeho viečko sa mu škubne, keď je unavený",
+      "category": "Body Parts",
+      "generated_at": "2026-12-06T18:26:46.616314"
     }
   ],
-  "last_updated": "2026-12-06T11:25:37.847373"
+  "last_updated": "2026-12-06T18:26:46.616315"
 }
