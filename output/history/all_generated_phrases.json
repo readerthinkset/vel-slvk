@@ -27369,7 +27369,28 @@
       "transliteration": "Potrebujeme este tri, uz staci.",
       "category": "Numbers",
       "generated_at": "2026-12-06T02:51:21.522142"
+    },
+    {
+      "english": "Hi, can I get a table?",
+      "slovak": "Dobrý deň, môžem si sadnúť?",
+      "transliteration": "Dobry den, mozom si sadnut?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-06T11:25:37.847354"
+    },
+    {
+      "english": "We have a reservation for two.",
+      "slovak": "Mám rezerváciu na dve osoby.",
+      "transliteration": "Mam rezervaciu na dve osoby",
+      "category": "Restaurant",
+      "generated_at": "2026-12-06T11:25:37.847370"
+    },
+    {
+      "english": "What’s good here today, chef?",
+      "slovak": "Čo je dnes tu najlepšie?",
+      "transliteration": "Co je dnes tu najlepse",
+      "category": "Restaurant",
+      "generated_at": "2026-12-06T11:25:37.847372"
     }
   ],
-  "last_updated": "2026-12-06T02:51:21.522145"
+  "last_updated": "2026-12-06T11:25:37.847373"
 }
