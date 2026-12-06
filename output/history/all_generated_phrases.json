@@ -27348,7 +27348,28 @@
       "transliteration": "Vypni polohu, radšej mám viac súkromia",
       "category": "Technology",
       "generated_at": "2026-12-05T18:33:36.590330"
+    },
+    {
+      "english": "I have one minute, just listen.",
+      "slovak": "Mám jednu minútu, len počúvaj.",
+      "transliteration": "Mam jednu minut'u, len pocuvaj.",
+      "category": "Numbers",
+      "generated_at": "2026-12-06T02:51:21.522122"
+    },
+    {
+      "english": "Give me two minutes, please.",
+      "slovak": "Daj mi dve minúty, prosím.",
+      "transliteration": "Daj mi dve minuty, prosim.",
+      "category": "Numbers",
+      "generated_at": "2026-12-06T02:51:21.522140"
+    },
+    {
+      "english": "We need three more, that’s it.",
+      "slovak": "Potrebujeme ešte tri, už stačí.",
+      "transliteration": "Potrebujeme este tri, uz staci.",
+      "category": "Numbers",
+      "generated_at": "2026-12-06T02:51:21.522142"
     }
   ],
-  "last_updated": "2026-12-05T18:33:36.590332"
+  "last_updated": "2026-12-06T02:51:21.522145"
 }
