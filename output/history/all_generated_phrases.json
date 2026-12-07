@@ -27432,7 +27432,28 @@
       "transliteration": "Uvolni celust, potom hovorme jasne.",
       "category": "Inspiration",
       "generated_at": "2026-12-07T02:56:47.955388"
+    },
+    {
+      "english": "Please help, I’m very dizzy, now.",
+      "slovak": "Prosím, pomôžte, je mi veľmi zle.",
+      "transliteration": "Prosim, pomozte, je mi velmi zle",
+      "category": "Emergency",
+      "generated_at": "2026-12-07T12:42:47.954243"
+    },
+    {
+      "english": "My child is sick, please hurry.",
+      "slovak": "Môje dieťa je zle, prosím, rýchlo.",
+      "transliteration": "Moje dieta je zle, prosim, rychlo",
+      "category": "Emergency",
+      "generated_at": "2026-12-07T12:42:47.954259"
+    },
+    {
+      "english": "Someone fell down, call help now.",
+      "slovak": "Niekto spadol, zavolajte pomoc hneď.",
+      "transliteration": "Niekto spadol, zavolajte pomoc hned",
+      "category": "Emergency",
+      "generated_at": "2026-12-07T12:42:47.954260"
     }
   ],
-  "last_updated": "2026-12-07T02:56:47.955389"
+  "last_updated": "2026-12-07T12:42:47.954261"
 }
