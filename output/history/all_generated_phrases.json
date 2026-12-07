@@ -27453,7 +27453,28 @@
       "transliteration": "Niekto spadol, zavolajte pomoc hned",
       "category": "Emergency",
       "generated_at": "2026-12-07T12:42:47.954260"
+    },
+    {
+      "english": "Where is the train platform, please?",
+      "slovak": "Kde je nástupište vlaku, prosím?",
+      "transliteration": "Kde je nastupište vlaku, prosím?",
+      "category": "Travel",
+      "generated_at": "2026-12-07T23:29:55.797777"
+    },
+    {
+      "english": "Is there a pharmacy nearby, please?",
+      "slovak": "Je poblíž lekáreň, prosím?",
+      "transliteration": "Je poblíž lekáreň, prosím?",
+      "category": "Travel",
+      "generated_at": "2026-12-07T23:29:55.797794"
+    },
+    {
+      "english": "How do I get to the center?",
+      "slovak": "Ako sa dostanem do centra?",
+      "transliteration": "Ako sa dostanem do centra?",
+      "category": "Travel",
+      "generated_at": "2026-12-07T23:29:55.797797"
     }
   ],
-  "last_updated": "2026-12-07T12:42:47.954261"
+  "last_updated": "2026-12-07T23:29:55.797799"
 }
