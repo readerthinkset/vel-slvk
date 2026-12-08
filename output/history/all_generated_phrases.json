@@ -27474,7 +27474,28 @@
       "transliteration": "Ako sa dostanem do centra?",
       "category": "Travel",
       "generated_at": "2026-12-07T23:29:55.797797"
+    },
+    {
+      "english": "Do you have it wrapped nicely?",
+      "slovak": "Máte to pekne zabalené?",
+      "transliteration": "Máte to pekne zabalené?",
+      "category": "Shopping",
+      "generated_at": "2026-12-08T07:20:50.850329"
+    },
+    {
+      "english": "Can I pay with cash here?",
+      "slovak": "Môžem tu zaplatiť hotovosťou?",
+      "transliteration": "Móžem tu zaplatiť hotovosťou?",
+      "category": "Shopping",
+      "generated_at": "2026-12-08T07:20:50.850341"
+    },
+    {
+      "english": "Is there a smaller size available?",
+      "slovak": "Máte aj menšiu veľkosť?",
+      "transliteration": "Máte aj menšiu veľkosť?",
+      "category": "Shopping",
+      "generated_at": "2026-12-08T07:20:50.850342"
     }
   ],
-  "last_updated": "2026-12-07T23:29:55.797799"
+  "last_updated": "2026-12-08T07:20:50.850344"
 }
