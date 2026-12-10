@@ -27579,7 +27579,28 @@
       "transliteration": "Najprv skontroluj poplatky, vyhneš sa prekvapeniam.",
       "category": "Finance",
       "generated_at": "2026-12-09T15:58:48.514080"
+    },
+    {
+      "english": "Those shoes feel a bit tight.",
+      "slovak": "Tie topánky sú trochu tesné.",
+      "transliteration": "Tie topánky sú trochu tesné.",
+      "category": "Clothes",
+      "generated_at": "2026-12-10T00:30:28.000314"
+    },
+    {
+      "english": "Your scarf looks really nice on you.",
+      "slovak": "Tvoj šál ti veľmi pristane.",
+      "transliteration": "Tvoj šál ti veľmi pristane.",
+      "category": "Clothes",
+      "generated_at": "2026-12-10T00:30:28.000327"
+    },
+    {
+      "english": "I love these leggings for workouts.",
+      "slovak": "Tieto legíny sú skvelé na cvičenie.",
+      "transliteration": "Tieto legíny sú skvelé na cvičenie.",
+      "category": "Clothes",
+      "generated_at": "2026-12-10T00:30:28.000328"
     }
   ],
-  "last_updated": "2026-12-09T15:58:48.514082"
+  "last_updated": "2026-12-10T00:30:28.000330"
 }
