@@ -27600,7 +27600,28 @@
       "transliteration": "Tieto legíny sú skvelé na cvičenie.",
       "category": "Clothes",
       "generated_at": "2026-12-10T00:30:28.000328"
+    },
+    {
+      "english": "My mom makes everything feel safe,",
+      "slovak": "Moja mama, robí všetko bezpečné",
+      "transliteration": "Moja mama robi všetko bezpečné",
+      "category": "Family Terms",
+      "generated_at": "2026-12-10T10:03:35.617180"
+    },
+    {
+      "english": "My dad always listens when I talk,",
+      "slovak": "Môj otec, vždy počúva, keď rozprávam",
+      "transliteration": "Môj otec vždy počúva keď rozprávam",
+      "category": "Family Terms",
+      "generated_at": "2026-12-10T10:03:35.617196"
+    },
+    {
+      "english": "My parents help me plan ahead,",
+      "slovak": "Moji rodičia mi pomáhajú plánovať dopredu",
+      "transliteration": "Moji rodičia mi pomáhajú plánovať dopredu",
+      "category": "Family Terms",
+      "generated_at": "2026-12-10T10:03:35.617199"
     }
   ],
-  "last_updated": "2026-12-10T00:30:28.000330"
+  "last_updated": "2026-12-10T10:03:35.617201"
 }
