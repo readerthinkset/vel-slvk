@@ -27747,7 +27747,28 @@
       "transliteration": "Nech sú prazdniny bez stresu, lahké.",
       "category": "Holidays",
       "generated_at": "2026-12-12T11:35:10.887332"
+    },
+    {
+      "english": "Excuse me, do you speak English?",
+      "slovak": "Prepáčte, rozprávate po anglicky?",
+      "transliteration": "Prepáčte, rozprávate po anglícky?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-12T17:45:20.034402"
+    },
+    {
+      "english": "I’m just looking, nothing special.",
+      "slovak": "Len sa pozerám, nič špeciálne.",
+      "transliteration": "Len sa pozerám, nič špeciálne.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-12T17:45:20.034417"
+    },
+    {
+      "english": "Can I pay by card here?",
+      "slovak": "Môžem tu platiť kartou?",
+      "transliteration": "Môžem tu platiť kartou?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-12T17:45:20.034419"
     }
   ],
-  "last_updated": "2026-12-12T11:35:10.887334"
+  "last_updated": "2026-12-12T17:45:20.034423"
 }
