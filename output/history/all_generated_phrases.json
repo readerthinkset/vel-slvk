@@ -27810,7 +27810,28 @@
       "transliteration": "Zostávaš pri mne, aj keď je to ťažké.",
       "category": "Friendship",
       "generated_at": "2026-12-13T09:21:10.886722"
+    },
+    {
+      "english": "Hope grows, even on tough days.",
+      "slovak": "Dúfam, rastie aj v ťažkých dňoch.",
+      "transliteration": "Dufam, rastie aj v tazkych dnoch",
+      "category": "Hope",
+      "generated_at": "2026-12-13T17:01:44.215682"
+    },
+    {
+      "english": "Take heart, things can improve.",
+      "slovak": "Zober si srdce, veci sa zlepšia.",
+      "transliteration": "Zober si srdce, veci sa zlepsia",
+      "category": "Hope",
+      "generated_at": "2026-12-13T17:01:44.215697"
+    },
+    {
+      "english": "Hold on, this will pass.",
+      "slovak": "Vydrž, aj toto prejde.",
+      "transliteration": "Vydrz, aj toto prejde",
+      "category": "Hope",
+      "generated_at": "2026-12-13T17:01:44.215698"
     }
   ],
-  "last_updated": "2026-12-13T09:21:10.886724"
+  "last_updated": "2026-12-13T17:01:44.215700"
 }
