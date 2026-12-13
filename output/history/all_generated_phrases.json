@@ -27768,7 +27768,28 @@
       "transliteration": "Môžem tu platiť kartou?",
       "category": "Common Expressions",
       "generated_at": "2026-12-12T17:45:20.034419"
+    },
+    {
+      "english": "Hello, how do I get there?",
+      "slovak": "Ahoj, ako sa tam dostanem?",
+      "transliteration": "Ahoj, ako sa tam dostanem?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-13T01:43:13.686404"
+    },
+    {
+      "english": "I would like two tickets, please.",
+      "slovak": "Dajte mi, prosím, dve lístky.",
+      "transliteration": "Dajte mi, prosím, dve lístky.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-13T01:43:13.686421"
+    },
+    {
+      "english": "How much does it cost, exactly?",
+      "slovak": "Koľko to presne stojí?",
+      "transliteration": "Koľko to presne stojí?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-13T01:43:13.686422"
     }
   ],
-  "last_updated": "2026-12-12T17:45:20.034423"
+  "last_updated": "2026-12-13T01:43:13.686424"
 }
