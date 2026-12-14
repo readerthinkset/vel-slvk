@@ -27873,7 +27873,28 @@
       "transliteration": "Dnes po-slem fak-tú-ru.",
       "category": "Work",
       "generated_at": "2026-12-14T09:45:19.272975"
+    },
+    {
+      "english": "Hi, welcome in, take a seat.",
+      "slovak": "Ahoj, vitaj, posaď sa.",
+      "transliteration": "Ajój, vitaj, posad sa.",
+      "category": "Greetings",
+      "generated_at": "2026-12-14T18:34:27.724220"
+    },
+    {
+      "english": "Great to meet you today, really.",
+      "slovak": "Rád ťa dnes spoznávam, naozaj.",
+      "transliteration": "Rad ťa dnes spoznáavam, naozaj.",
+      "category": "Greetings",
+      "generated_at": "2026-12-14T18:34:27.724232"
+    },
+    {
+      "english": "Welcome! I'm happy you're here.",
+      "slovak": "Vitaj! Som rád, že si tu.",
+      "transliteration": "Vitaj! Som rád, že si tu.",
+      "category": "Greetings",
+      "generated_at": "2026-12-14T18:34:27.724234"
     }
   ],
-  "last_updated": "2026-12-14T09:45:19.272978"
+  "last_updated": "2026-12-14T18:34:27.724236"
 }
