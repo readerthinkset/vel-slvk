@@ -27831,7 +27831,28 @@
       "transliteration": "Vydrz, aj toto prejde",
       "category": "Hope",
       "generated_at": "2026-12-13T17:01:44.215698"
+    },
+    {
+      "english": "It’s humid today, so dress light.",
+      "slovak": "Dnes je dusno, obleč si ľahko.",
+      "transliteration": "Dnes je dusno, oblec si ľahko.",
+      "category": "Weather",
+      "generated_at": "2026-12-14T01:31:24.472420"
+    },
+    {
+      "english": "The air is crisp this morning.",
+      "slovak": "Ráno je vzduch ostrý a svieži.",
+      "transliteration": "Ráno je vzduch ostry a sviezi.",
+      "category": "Weather",
+      "generated_at": "2026-12-14T01:31:24.472433"
+    },
+    {
+      "english": "It’s getting chilly, I’ll grab a coat.",
+      "slovak": "Je mi čoraz chladnejšie, vezmem si kabát.",
+      "transliteration": "Je mi coraz chladnejšie, vezmem si kabát.",
+      "category": "Weather",
+      "generated_at": "2026-12-14T01:31:24.472435"
     }
   ],
-  "last_updated": "2026-12-13T17:01:44.215700"
+  "last_updated": "2026-12-14T01:31:24.472437"
 }
