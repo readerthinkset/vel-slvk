@@ -27915,7 +27915,28 @@
       "transliteration": "Jeleň opatrne kráča trávou.",
       "category": "Animals",
       "generated_at": "2026-12-15T07:19:05.054761"
+    },
+    {
+      "english": "Time flies, so enjoy today.",
+      "slovak": "Čas letí, tak si uži dnešok.",
+      "transliteration": "Čas leti, tak si uži dnešok.",
+      "category": "Time",
+      "generated_at": "2026-12-15T15:50:54.016177"
+    },
+    {
+      "english": "Hang on, I'll be there soon.",
+      "slovak": "Počkaj, hneď tam budem.",
+      "transliteration": "Počkaj, hneď tam budem.",
+      "category": "Time",
+      "generated_at": "2026-12-15T15:50:54.016189"
+    },
+    {
+      "english": "We still have time, don't worry.",
+      "slovak": "Ešte máme čas, neboj sa.",
+      "transliteration": "Ešte máme čas, neboj sa.",
+      "category": "Time",
+      "generated_at": "2026-12-15T15:50:54.016191"
     }
   ],
-  "last_updated": "2026-12-15T07:19:05.054764"
+  "last_updated": "2026-12-15T15:50:54.016193"
 }
