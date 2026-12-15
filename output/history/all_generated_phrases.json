@@ -27894,7 +27894,28 @@
       "transliteration": "Vitaj! Som rád, že si tu.",
       "category": "Greetings",
       "generated_at": "2026-12-14T18:34:27.724234"
+    },
+    {
+      "english": "A fox hunts near the riverbank.",
+      "slovak": "Líška loví pri brehu rieky.",
+      "transliteration": "Líška loví pri brehu rieky.",
+      "category": "Animals",
+      "generated_at": "2026-12-15T07:19:05.054716"
+    },
+    {
+      "english": "The owl wakes, softly in the dark.",
+      "slovak": "Sova sa prebudí, potichu v tme.",
+      "transliteration": "Sova sa prebudí, potichu v tme.",
+      "category": "Animals",
+      "generated_at": "2026-12-15T07:19:05.054759"
+    },
+    {
+      "english": "A deer steps carefully through the grass.",
+      "slovak": "Jeleň opatrne kráča trávou.",
+      "transliteration": "Jeleň opatrne kráča trávou.",
+      "category": "Animals",
+      "generated_at": "2026-12-15T07:19:05.054761"
     }
   ],
-  "last_updated": "2026-12-14T18:34:27.724236"
+  "last_updated": "2026-12-15T07:19:05.054764"
 }
