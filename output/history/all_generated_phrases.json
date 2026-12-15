@@ -27936,7 +27936,28 @@
       "transliteration": "Ešte máme čas, neboj sa.",
       "category": "Time",
       "generated_at": "2026-12-15T15:50:54.016191"
+    },
+    {
+      "english": "I have three apples today.",
+      "slovak": "Mám dnes tri jablká.",
+      "transliteration": "Mam dnes tri jablka",
+      "category": "Numbers",
+      "generated_at": "2026-12-15T22:40:44.029503"
+    },
+    {
+      "english": "Please give me two more coffees.",
+      "slovak": "Prosím, dajte mi ešte dve kávy.",
+      "transliteration": "Prosím dajte mi ešce dve kávy",
+      "category": "Numbers",
+      "generated_at": "2026-12-15T22:40:44.029519"
+    },
+    {
+      "english": "Wait for me, in five minutes.",
+      "slovak": "Počkajte na mňa, za päť minút.",
+      "transliteration": "Pockajte na mňa, za pät minút",
+      "category": "Numbers",
+      "generated_at": "2026-12-15T22:40:44.029521"
     }
   ],
-  "last_updated": "2026-12-15T15:50:54.016193"
+  "last_updated": "2026-12-15T22:40:44.029524"
 }
