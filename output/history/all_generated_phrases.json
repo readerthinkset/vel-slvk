@@ -27957,7 +27957,28 @@
       "transliteration": "Pockajte na mňa, za pät minút",
       "category": "Numbers",
       "generated_at": "2026-12-15T22:40:44.029521"
+    },
+    {
+      "english": "I can do this, one step.",
+      "slovak": "Zvládnem to, krok po kroku.",
+      "transliteration": "ZvLADMem to, krok po kroku",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T04:38:55.037002"
+    },
+    {
+      "english": "I speak up, even if it’s hard.",
+      "slovak": "Hovorím nahlas, aj keď je to ťažké.",
+      "transliteration": "HOVAorim nahLAS, aj kedy je to TAZhke",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T04:38:55.037017"
+    },
+    {
+      "english": "I keep going, despite my mistakes.",
+      "slovak": "Pokračujem, aj keď robím chyby.",
+      "transliteration": "POKračujem, aj khe Godim CHyby",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T04:38:55.037018"
     }
   ],
-  "last_updated": "2026-12-15T22:40:44.029524"
+  "last_updated": "2026-12-16T04:38:55.037019"
 }
