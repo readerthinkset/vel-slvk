@@ -27978,7 +27978,28 @@
       "transliteration": "POKračujem, aj khe Godim CHyby",
       "category": "Confidence",
       "generated_at": "2026-12-16T04:38:55.037018"
+    },
+    {
+      "english": "I open the curtains, let in light.",
+      "slovak": "Otvorím závesy, pustím dnu svetlo.",
+      "transliteration": "Otvorim zavěsy, pustim dnu svetlo.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T09:40:46.026201"
+    },
+    {
+      "english": "I check my messages, then put them away.",
+      "slovak": "Pozriem si správy, potom ich odložím.",
+      "transliteration": "Pozriem si spravy, potom ich odlozim.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T09:40:46.026215"
+    },
+    {
+      "english": "I make my bed, quickly but neatly.",
+      "slovak": "Urobím si posteľ, rýchlo a poriadne.",
+      "transliteration": "Urobim si postel, rychlo a poriadne.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T09:40:46.026216"
     }
   ],
-  "last_updated": "2026-12-16T04:38:55.037019"
+  "last_updated": "2026-12-16T09:40:46.026218"
 }
