@@ -28083,7 +28083,28 @@
       "transliteration": "Sl-neč-ná o-ranžo-vá, zahre-je ce-lý den.",
       "category": "Colors",
       "generated_at": "2026-12-17T09:18:09.977141"
+    },
+    {
+      "english": "Thank you for being so kind, today.",
+      "slovak": "Ďakujem, že si dnes taký milý.",
+      "transliteration": "Diakujem, ze si dnes taký milý",
+      "category": "Gratitude",
+      "generated_at": "2026-12-17T16:13:10.143769"
+    },
+    {
+      "english": "I’m grateful for your steady support.",
+      "slovak": "Som vďačný za tvoju neustálu podporu.",
+      "transliteration": "Som vdačný za tvoju neustalu podporu",
+      "category": "Gratitude",
+      "generated_at": "2026-12-17T16:13:10.143785"
+    },
+    {
+      "english": "Thanks for your help, I appreciate it.",
+      "slovak": "Vďaka za tvoju pomoc, vážim si to.",
+      "transliteration": "Vďaka za tvoju pomoc, vazim si to",
+      "category": "Gratitude",
+      "generated_at": "2026-12-17T16:13:10.143787"
     }
   ],
-  "last_updated": "2026-12-17T09:18:09.977144"
+  "last_updated": "2026-12-17T16:13:10.143789"
 }
