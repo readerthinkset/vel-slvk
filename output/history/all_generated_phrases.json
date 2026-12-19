@@ -28167,7 +28167,28 @@
       "transliteration": "Potrebujem nove rukavice.",
       "category": "Clothes",
       "generated_at": "2026-12-18T16:01:39.052068"
+    },
+    {
+      "english": "Step out, even if your hands shake.",
+      "slovak": "Kroť von, aj keď sa trasú ruky.",
+      "transliteration": "Kroť von, aj keď sa trasú ruky.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T00:57:14.017018"
+    },
+    {
+      "english": "Tell the truth, even when it scares you.",
+      "slovak": "Povedz pravdu, aj keď sa bojíš.",
+      "transliteration": "Povedz pravdu, aj keď sa bojíš.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T00:57:14.017036"
+    },
+    {
+      "english": "Ask for help, if you need it.",
+      "slovak": "Požiadaj o pomoc, keď ju potrebuješ.",
+      "transliteration": "Požiadaj o pomoc, keď ju potrebuješ.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T00:57:14.017038"
     }
   ],
-  "last_updated": "2026-12-18T16:01:39.052071"
+  "last_updated": "2026-12-19T00:57:14.017041"
 }
