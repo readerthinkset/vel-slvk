@@ -28209,7 +28209,28 @@
       "transliteration": "Dám si niečo ľahké na jedenie.",
       "category": "Restaurant",
       "generated_at": "2026-12-19T08:55:04.533235"
+    },
+    {
+      "english": "Stay with it, even when it drags.",
+      "slovak": "Vydrž, aj keď to ťahá.",
+      "transliteration": "Vy-dŕž, aj ko-ď ťa-há",
+      "category": "Perseverance",
+      "generated_at": "2026-12-19T15:18:05.087390"
+    },
+    {
+      "english": "You’re learning, keep going, no pressure.",
+      "slovak": "Učíš sa, pokračuj, žiadny stres.",
+      "transliteration": "U-chíš sa, po-kra-čuj, žia-dny stres",
+      "category": "Perseverance",
+      "generated_at": "2026-12-19T15:18:05.087404"
+    },
+    {
+      "english": "When it’s messy, keep trying anyway.",
+      "slovak": "Keď je to chaotické, skús ďalej.",
+      "transliteration": "Keď je to chao-tic-ké, skús ďa-lej",
+      "category": "Perseverance",
+      "generated_at": "2026-12-19T15:18:05.087406"
     }
   ],
-  "last_updated": "2026-12-19T08:55:04.533237"
+  "last_updated": "2026-12-19T15:18:05.087408"
 }
