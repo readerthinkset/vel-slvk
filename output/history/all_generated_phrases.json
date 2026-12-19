@@ -28188,7 +28188,28 @@
       "transliteration": "Požiadaj o pomoc, keď ju potrebuješ.",
       "category": "Courage",
       "generated_at": "2026-12-19T00:57:14.017038"
+    },
+    {
+      "english": "Could I order now, please?",
+      "slovak": "Môžem si teraz objednať, prosím?",
+      "transliteration": "Môžem si teraz objednať, prosím?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-19T08:55:04.533218"
+    },
+    {
+      "english": "What’s the house specialty today?",
+      "slovak": "Aká je dnes domáca špecialita?",
+      "transliteration": "Aká je dnes domáca špecialita?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-19T08:55:04.533234"
+    },
+    {
+      "english": "I’d like something light to eat.",
+      "slovak": "Dám si niečo ľahké na jedenie.",
+      "transliteration": "Dám si niečo ľahké na jedenie.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-19T08:55:04.533235"
     }
   ],
-  "last_updated": "2026-12-19T00:57:14.017041"
+  "last_updated": "2026-12-19T08:55:04.533237"
 }
