@@ -28272,7 +28272,28 @@
       "transliteration": "Jeho vlasová línia je v zime napnutá",
       "category": "Body Parts",
       "generated_at": "2026-12-20T09:01:04.691964"
+    },
+    {
+      "english": "I feel closer to you every day.",
+      "slovak": "Cítim sa k tebe každý deň bližšie.",
+      "transliteration": "Tsítim sa k tebe každý deň bližšíe.",
+      "category": "Relationships",
+      "generated_at": "2026-12-20T15:31:20.463945"
+    },
+    {
+      "english": "You’re my calm, even when life is loud.",
+      "slovak": "Si môj pokoj, aj keď je svet hlučný.",
+      "transliteration": "Si môj pokoj, aj keď je svet hlučný.",
+      "category": "Relationships",
+      "generated_at": "2026-12-20T15:31:20.463958"
+    },
+    {
+      "english": "I can be myself with you.",
+      "slovak": "S tebou môžem byť úplne sám",
+      "transliteration": "So tebou môžem byť úplne sám/sama sebou.",
+      "category": "Relationships",
+      "generated_at": "2026-12-20T15:31:20.463960"
     }
   ],
-  "last_updated": "2026-12-20T09:01:04.691967"
+  "last_updated": "2026-12-20T15:31:20.463962"
 }
