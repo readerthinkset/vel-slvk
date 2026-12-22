@@ -28398,7 +28398,28 @@
       "transliteration": "Pouzi slovenčinu dnes, aj len trochu.",
       "category": "Success",
       "generated_at": "2026-12-22T09:51:42.625363"
+    },
+    {
+      "english": "I feel tense, before I speak.",
+      "slovak": "Cítim napätie, než začnem hovoriť.",
+      "transliteration": "Chitim napatye, nez zacnem hovorit",
+      "category": "Feelings",
+      "generated_at": "2026-12-22T17:21:53.929698"
+    },
+    {
+      "english": "A tight knot sits in my chest.",
+      "slovak": "V hrudi mám zatiahnutý uzol.",
+      "transliteration": "V hrudi mam zatiahnutý uzol",
+      "category": "Feelings",
+      "generated_at": "2026-12-22T17:21:53.929713"
+    },
+    {
+      "english": "I’m feeling awkward, in this moment.",
+      "slovak": "Som teraz trochu trápny, v tej chvíli.",
+      "transliteration": "Som teraz trochu trapny, v tej chvili",
+      "category": "Feelings",
+      "generated_at": "2026-12-22T17:21:53.929715"
     }
   ],
-  "last_updated": "2026-12-22T09:51:42.625366"
+  "last_updated": "2026-12-22T17:21:53.929717"
 }
