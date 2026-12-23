@@ -28440,7 +28440,28 @@
       "transliteration": "Dnes mi je vidno šťastie na tvári.",
       "category": "Joy",
       "generated_at": "2026-12-23T01:59:40.024225"
+    },
+    {
+      "english": "I love fresh bread, warm and crusty.",
+      "slovak": "Mám rád čerstvý chlieb, teplý a chrumkavý.",
+      "transliteration": "Mam rad čerstvy chlieb, teply a chrumkavy.",
+      "category": "Food",
+      "generated_at": "2026-12-23T09:35:58.272957"
+    },
+    {
+      "english": "The pasta sauce tastes homemade, not too salty.",
+      "slovak": "Omáčka na cestovinách chutí domácky, nie je slaná.",
+      "transliteration": "Omačka na cestovinach chuti domácky, nie je slana.",
+      "category": "Food",
+      "generated_at": "2026-12-23T09:35:58.272971"
+    },
+    {
+      "english": "My salad is crunchy, with lemon dressing.",
+      "slovak": "Môj šalát je chrumkavý, s citrónovým dresingom.",
+      "transliteration": "Môj salat je chrumkavy, s citrónovym dresingom.",
+      "category": "Food",
+      "generated_at": "2026-12-23T09:35:58.272973"
     }
   ],
-  "last_updated": "2026-12-23T01:59:40.024227"
+  "last_updated": "2026-12-23T09:35:58.272975"
 }
