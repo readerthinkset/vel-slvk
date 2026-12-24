@@ -28524,7 +28524,28 @@
       "transliteration": "Zvoľni, krok po kroku, deň po dni.",
       "category": "Patience",
       "generated_at": "2026-12-24T09:53:12.397544"
+    },
+    {
+      "english": "Relax your shoulders, stay balanced.",
+      "slovak": "Uvoľni ramená, zostaň vyrovnaný.",
+      "transliteration": "Uvoľni ramená, zostaň vyrovnaný",
+      "category": "Balance",
+      "generated_at": "2026-12-24T16:58:08.803663"
+    },
+    {
+      "english": "Breathe in, then soften your knees.",
+      "slovak": "Nadychni sa, potom zmäkči kolená.",
+      "transliteration": "Nadychni sa, potom zmäkči kolená",
+      "category": "Balance",
+      "generated_at": "2026-12-24T16:58:08.803674"
+    },
+    {
+      "english": "Eyes forward, keep your weight centered.",
+      "slovak": "Pozeraj dopredu, váhu maj v strede.",
+      "transliteration": "Pozeraj dopredu, váhu maj v strede",
+      "category": "Balance",
+      "generated_at": "2026-12-24T16:58:08.803676"
     }
   ],
-  "last_updated": "2026-12-24T09:53:12.397546"
+  "last_updated": "2026-12-24T16:58:08.803678"
 }
