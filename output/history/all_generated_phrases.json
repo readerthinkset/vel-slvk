@@ -28650,7 +28650,28 @@
       "transliteration": "Zvolíš trpezlivosť, nie paniku.",
       "category": "Strength",
       "generated_at": "2026-12-26T09:27:49.315060"
+    },
+    {
+      "english": "Can you say that again, please?",
+      "slovak": "Môžete to povedať ešte raz, prosím?",
+      "transliteration": "Mozhete to povedat ešče raz, prosim?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-26T15:59:59.949303"
+    },
+    {
+      "english": "I’ll be there in five minutes.",
+      "slovak": "Budem tam o päť minút.",
+      "transliteration": "Budem tam o pät minút.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-26T15:59:59.949316"
+    },
+    {
+      "english": "Where do I get a ticket?",
+      "slovak": "Kde si kúpim lístok?",
+      "transliteration": "Kde si kúpim líštok?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-26T15:59:59.949318"
     }
   ],
-  "last_updated": "2026-12-26T09:27:49.315063"
+  "last_updated": "2026-12-26T15:59:59.949319"
 }
