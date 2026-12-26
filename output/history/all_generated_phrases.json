@@ -28608,7 +28608,28 @@
       "transliteration": "Dnes večer si len oddýchnime spolu",
       "category": "Time",
       "generated_at": "2026-12-25T16:58:13.789888"
+    },
+    {
+      "english": "Join us for Sunday coffee, please.",
+      "slovak": "Pridajte sa k nám, na nedeľnú kávu.",
+      "transliteration": "Pridajte sa k nám, na nedeľnú kávu",
+      "category": "Culture",
+      "generated_at": "2026-12-26T01:53:54.162588"
+    },
+    {
+      "english": "We cook together, right in the yard.",
+      "slovak": "Varíme spolu, priamo na dvore.",
+      "transliteration": "Varíme spolu, priamo na dvore",
+      "category": "Culture",
+      "generated_at": "2026-12-26T01:53:54.162601"
+    },
+    {
+      "english": "They always welcome you with a grin.",
+      "slovak": "Vždy vás privítajú s úsmevom.",
+      "transliteration": "Vždy vás privítajú s úsmevom",
+      "category": "Culture",
+      "generated_at": "2026-12-26T01:53:54.162603"
     }
   ],
-  "last_updated": "2026-12-25T16:58:13.789890"
+  "last_updated": "2026-12-26T01:53:54.162605"
 }
