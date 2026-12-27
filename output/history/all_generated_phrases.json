@@ -28692,7 +28692,28 @@
       "transliteration": "Ďakujem, že mi to hovoríš, počúvam.",
       "category": "Kindness",
       "generated_at": "2026-12-27T01:05:20.670919"
+    },
+    {
+      "english": "Drink water, feel lighter all day.",
+      "slovak": "Pite vodu, cítite sa ľahšie celý deň.",
+      "transliteration": "Pí-te vo-du, cí-ti-te sa ľah-šie ce-lý deň.",
+      "category": "Health",
+      "generated_at": "2026-12-27T09:51:06.602193"
+    },
+    {
+      "english": "Eat mindfully, notice how you feel.",
+      "slovak": "Jedzte všímavo, vnímajte, ako sa cítite.",
+      "transliteration": "Jedz-te všimí-vo, vní-maj-te, a-ko sa cí-ti-te.",
+      "category": "Health",
+      "generated_at": "2026-12-27T09:51:06.602206"
+    },
+    {
+      "english": "Add a fruit snack for energy.",
+      "slovak": "Pridajte ovocnú desiatu pre energiu.",
+      "transliteration": "Pridaj-te o-voc-nú de-si-a-tu pre e-ner-giu.",
+      "category": "Health",
+      "generated_at": "2026-12-27T09:51:06.602208"
     }
   ],
-  "last_updated": "2026-12-27T01:05:20.670920"
+  "last_updated": "2026-12-27T09:51:06.602210"
 }
