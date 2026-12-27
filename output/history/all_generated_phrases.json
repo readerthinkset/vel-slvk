@@ -28671,7 +28671,28 @@
       "transliteration": "Kde si kúpim líštok?",
       "category": "Common Expressions",
       "generated_at": "2026-12-26T15:59:59.949318"
+    },
+    {
+      "english": "I hope you feel supported right now.",
+      "slovak": "Prajem ti, aby si sa cítil podporovaný.",
+      "transliteration": "Prajem ti, aby si sa cítil podporovaný.",
+      "category": "Kindness",
+      "generated_at": "2026-12-27T01:05:20.670906"
+    },
+    {
+      "english": "You can take your time, no rush.",
+      "slovak": "Máš čas, nemusíš sa ponáhľať.",
+      "transliteration": "Máš čas, nemusíš sa ponáhľať.",
+      "category": "Kindness",
+      "generated_at": "2026-12-27T01:05:20.670918"
+    },
+    {
+      "english": "Thanks for telling me, I’m listening.",
+      "slovak": "Ďakujem, že mi to hovoríš, počúvam.",
+      "transliteration": "Ďakujem, že mi to hovoríš, počúvam.",
+      "category": "Kindness",
+      "generated_at": "2026-12-27T01:05:20.670919"
     }
   ],
-  "last_updated": "2026-12-26T15:59:59.949319"
+  "last_updated": "2026-12-27T01:05:20.670920"
 }
