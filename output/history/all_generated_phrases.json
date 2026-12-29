@@ -28797,7 +28797,28 @@
       "transliteration": "Preskoc poplatky, nech ti ostane viac.",
       "category": "Finance",
       "generated_at": "2026-12-28T20:30:38.645087"
+    },
+    {
+      "english": "Call 112, I need help urgently.",
+      "slovak": "Zavolajte 112, potrebujem pomoc.",
+      "transliteration": "Zavolajte one-twelve, potrebujem pomoc.",
+      "category": "Emergency",
+      "generated_at": "2026-12-29T04:04:07.608588"
+    },
+    {
+      "english": "Someone is bleeding heavily, please help.",
+      "slovak": "Niekto silno krváca, prosím pomôžte.",
+      "transliteration": "Niekto silno krváca, prosím pomôžte.",
+      "category": "Emergency",
+      "generated_at": "2026-12-29T04:04:07.608601"
+    },
+    {
+      "english": "I can’t hear well, I’m in trouble.",
+      "slovak": "Slabo počujem, je to problém.",
+      "transliteration": "Slabo počujem, je to problém.",
+      "category": "Emergency",
+      "generated_at": "2026-12-29T04:04:07.608602"
     }
   ],
-  "last_updated": "2026-12-28T20:30:38.645090"
+  "last_updated": "2026-12-29T04:04:07.608604"
 }
