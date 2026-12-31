@@ -28923,7 +28923,28 @@
       "transliteration": "Pogovoriva se, in je bolje",
       "category": "Relationships",
       "generated_at": "2026-12-30T17:25:33.490725"
+    },
+    {
+      "english": "Do you have it in stock today?",
+      "slovak": "Mávate to dnes skladom?",
+      "transliteration": "Má-vate to dnes sklá-dom?",
+      "category": "Shopping",
+      "generated_at": "2026-12-31T02:01:06.140719"
+    },
+    {
+      "english": "Can I try this on in here?",
+      "slovak": "Môžem si to tu vyskúšať?",
+      "transliteration": "Mó-žem si to tu vy-skú-šať?",
+      "category": "Shopping",
+      "generated_at": "2026-12-31T02:01:06.140736"
+    },
+    {
+      "english": "Where is the checkout, exactly?",
+      "slovak": "Kde presne je pokladňa?",
+      "transliteration": "Kde pre-sne je po-kad-ňa?",
+      "category": "Shopping",
+      "generated_at": "2026-12-31T02:01:06.140737"
     }
   ],
-  "last_updated": "2026-12-30T17:25:33.490727"
+  "last_updated": "2026-12-31T02:01:06.140740"
 }
