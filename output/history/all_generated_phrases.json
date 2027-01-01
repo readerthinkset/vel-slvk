@@ -29028,7 +29028,28 @@
       "transliteration": "Pytai sa este raz, potom si ver.",
       "category": "Wisdom",
       "generated_at": "2027-01-01T10:43:36.065001"
+    },
+    {
+      "english": "Take a deep breath, get ready.",
+      "slovak": "Nadychni sa, priprav sa.",
+      "transliteration": "Nadychni sa, priprav sa.",
+      "category": "Directions",
+      "generated_at": "2027-01-01T17:52:06.893461"
+    },
+    {
+      "english": "Put your tongue gently forward.",
+      "slovak": "Posuň jazyk jemne dopredu.",
+      "transliteration": "Posuň jazyk jemne dopredu.",
+      "category": "Directions",
+      "generated_at": "2027-01-01T17:52:06.893476"
+    },
+    {
+      "english": "Keep your jaw relaxed while saying it.",
+      "slovak": "Maj uvoľnenú čeľusť pri vyslovení.",
+      "transliteration": "Maj uvoľnenú čeľusť pri vyslovení.",
+      "category": "Directions",
+      "generated_at": "2027-01-01T17:52:06.893477"
     }
   ],
-  "last_updated": "2027-01-01T10:43:36.065003"
+  "last_updated": "2027-01-01T17:52:06.893478"
 }
