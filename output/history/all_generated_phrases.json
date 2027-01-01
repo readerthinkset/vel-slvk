@@ -29007,7 +29007,28 @@
       "transliteration": "Machovo zelená, svi-ža a po-ko-jna na jar",
       "category": "Colors",
       "generated_at": "2027-01-01T02:17:31.699080"
+    },
+    {
+      "english": "Slow breathing, calm thoughts will follow.",
+      "slovak": "Pomaly dýchaj, pokoj prídu s myšlienkami.",
+      "transliteration": "Pomali dyhach, pokoj prídu s myslyenkyami.",
+      "category": "Wisdom",
+      "generated_at": "2027-01-01T10:43:36.064981"
+    },
+    {
+      "english": "Listen first, answer when you’re ready.",
+      "slovak": "Najprv počúvaj, odpovedaj, keď si pripravený.",
+      "transliteration": "Najprv poču-vaj, odpovedaj, kedy si pripraveny.",
+      "category": "Wisdom",
+      "generated_at": "2027-01-01T10:43:36.064998"
+    },
+    {
+      "english": "Ask once more, then trust yourself.",
+      "slovak": "Pýtaj sa ešte raz, potom si ver.",
+      "transliteration": "Pytai sa este raz, potom si ver.",
+      "category": "Wisdom",
+      "generated_at": "2027-01-01T10:43:36.065001"
     }
   ],
-  "last_updated": "2027-01-01T02:17:31.699083"
+  "last_updated": "2027-01-01T10:43:36.065003"
 }
