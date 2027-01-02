@@ -29091,7 +29091,28 @@
       "transliteration": "Dnes budem hovoriť, a zostať pokojný.",
       "category": "Confidence",
       "generated_at": "2027-01-02T09:55:29.406637"
+    },
+    {
+      "english": "Relax your shoulders, just for now.",
+      "slovak": "Uvoľni si ramená, len na chvíľu.",
+      "transliteration": "Uvoľni si ramená, len na chvíľu.",
+      "category": "Mindfulness",
+      "generated_at": "2027-01-02T16:44:03.148744"
+    },
+    {
+      "english": "Soften your gaze, and breathe calmly.",
+      "slovak": "Zjemni pohľad a dýchaj pokojne.",
+      "transliteration": "Zjemni pohľad a dýchaj pokojne.",
+      "category": "Mindfulness",
+      "generated_at": "2027-01-02T16:44:03.148757"
+    },
+    {
+      "english": "Feel your feet, steady on the floor.",
+      "slovak": "Cíť svoje chodidlá, pevne na zemi.",
+      "transliteration": "Cíť svoje chodidlá, pevne na zemi.",
+      "category": "Mindfulness",
+      "generated_at": "2027-01-02T16:44:03.148759"
     }
   ],
-  "last_updated": "2027-01-02T09:55:29.406639"
+  "last_updated": "2027-01-02T16:44:03.148761"
 }
