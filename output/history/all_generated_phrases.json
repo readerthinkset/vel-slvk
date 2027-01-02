@@ -29049,7 +29049,28 @@
       "transliteration": "Maj uvoľnenú čeľusť pri vyslovení.",
       "category": "Directions",
       "generated_at": "2027-01-01T17:52:06.893477"
+    },
+    {
+      "english": "Hello, it’s great to see you.",
+      "slovak": "Ahoj, veľmi rád ťa vidím.",
+      "transliteration": "Ahoj, veľmi rad ťa vidím.",
+      "category": "Greetings",
+      "generated_at": "2027-01-02T02:18:48.328458"
+    },
+    {
+      "english": "Hi! I’m glad you could make it.",
+      "slovak": "Ahoj, som rád, že si prišiel.",
+      "transliteration": "Ahoj, som rád, že si prišiel.",
+      "category": "Greetings",
+      "generated_at": "2027-01-02T02:18:48.328470"
+    },
+    {
+      "english": "Welcome back, how have you been?",
+      "slovak": "Vitaj späť, ako sa máš?",
+      "transliteration": "Vitaj späť, ako sa máš?",
+      "category": "Greetings",
+      "generated_at": "2027-01-02T02:18:48.328472"
     }
   ],
-  "last_updated": "2027-01-01T17:52:06.893478"
+  "last_updated": "2027-01-02T02:18:48.328473"
 }
