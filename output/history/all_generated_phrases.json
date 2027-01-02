@@ -29070,7 +29070,28 @@
       "transliteration": "Vitaj späť, ako sa máš?",
       "category": "Greetings",
       "generated_at": "2027-01-02T02:18:48.328472"
+    },
+    {
+      "english": "I’m getting better, one conversation at a time.",
+      "slovak": "Zlepšujem sa, krok po kroku v rozhovoroch.",
+      "transliteration": "Zlepšujem sa, krok po kroku v rozhovoroch.",
+      "category": "Confidence",
+      "generated_at": "2027-01-02T09:55:29.406623"
+    },
+    {
+      "english": "I can understand you, even if slowly.",
+      "slovak": "Rozumiem ti, aj keď pomaly.",
+      "transliteration": "Rozumiem ti, aj keď pomaly.",
+      "category": "Confidence",
+      "generated_at": "2027-01-02T09:55:29.406635"
+    },
+    {
+      "english": "Today, I’ll speak, and stay steady.",
+      "slovak": "Dnes budem hovoriť, a zostať pokojný.",
+      "transliteration": "Dnes budem hovoriť, a zostať pokojný.",
+      "category": "Confidence",
+      "generated_at": "2027-01-02T09:55:29.406637"
     }
   ],
-  "last_updated": "2027-01-02T02:18:48.328473"
+  "last_updated": "2027-01-02T09:55:29.406639"
 }
